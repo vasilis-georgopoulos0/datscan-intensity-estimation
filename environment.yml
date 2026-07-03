@@ -1,0 +1,17 @@
+name: datscan-intensity-estimation
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - matplotlib
+  - scipy
+  - scikit-learn
+  - pillow
+  - seaborn
+  - jupyter
+  - pydot
+  - pip
+  - pip:
+      - tensorflow

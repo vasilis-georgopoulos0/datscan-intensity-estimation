@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "DaTSCAN Intensity Estimation with a Convolutional Neural Network"
+message: "If you use this repository, please cite it using the metadata from this file."
+type: software
+authors:
+  - family-names: Georgopoulos
+    given-names: Vasileios
+repository-code: "https://github.com/<username>/datscan-intensity-estimation"
+abstract: "Synthetic DaTSCAN like image generation and CNN based regression of background and striatal lobe intensity proportions."
+keywords:
+  - DaTSCAN
+  - SPECT
+  - convolutional neural network
+  - regression
+  - synthetic medical imaging
+  - brain imaging
+license: MIT
+version: 1.0.0
+date-released: "2025-01-01"
